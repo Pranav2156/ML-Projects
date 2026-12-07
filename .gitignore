@@ -8,3 +8,5 @@ ChessEloPredictor/output.csv
 ExoPlanetPredictor/exoTrain.csv
 PotentialHazardousAsteriodPredictor/dataset.csv
 PotentialHazardousAsteriodPredictor/dataset.csv.gz
+CreditCardFraudDetection/creditcard.csv
+CreditCardFraudDetection/creditcard.csv.gz
